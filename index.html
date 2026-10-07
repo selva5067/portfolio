@@ -61,8 +61,10 @@
             <nav class="nav-menu" id="nav-menu">
                 <ul>
                     <li><a href="#hero" class="nav-link active">Home</a></li>
-                    <li><a href="#work" class="nav-link">My Work</a></li>
-                    <li><a href="#why-me" class="nav-link">Why Me</a></li>
+                    <li><a href="#experience" class="nav-link">Experience & Edu</a></li>
+                    <li><a href="#work" class="nav-link">Projects</a></li>
+                    <li><a href="#skills" class="nav-link">Competencies</a></li>
+                    <li><a href="#leadership" class="nav-link">Leadership & Certs</a></li>
                     <li><a href="#contact" class="nav-link">Contact</a></li>
                 </ul>
             </nav>
@@ -72,7 +74,7 @@
                     <i data-lucide="sun" class="sun-icon"></i>
                     <i data-lucide="moon" class="moon-icon"></i>
                 </button>
-                <a href="./assets/resume.pdf" download="Selva_Praveen_CV.pdf" class="btn btn-sm btn-outline nav-cv-btn"><i data-lucide="download" style="width: 14px; height: 14px; margin-right: 4px;"></i> Download CV</a>
+                <a href="./assets/resume.pdf" download="Selva_Praveen_CV.pdf" class="btn btn-sm btn-outline nav-cv-btn"><i data-lucide="download" style="width: 14px; height: 14px; margin-right: 4px;"></i> Download Resume</a>
                 <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
                     <i data-lucide="menu"></i>
                 </button>
@@ -85,12 +87,12 @@
         <section id="hero" class="hero-section">
             <div class="container hero-container">
                 <div class="hero-content">
-                    <div class="badge">B.Tech AI & Data Science Student</div>
+                    <div class="badge">B.E. AI & Data Science | 90% Aggregate</div>
                     <h1 class="hero-title">
-                        Crafting High-Performance <span class="gradient-text">MERN Stack</span> Applications
+                        Crafting Scalable <span class="gradient-text">Web & AI Solutions</span>
                     </h1>
                     <p class="hero-subtitle">
-                        I am <strong class="text-highlight">Selva Praveen C</strong>. I bridge the gap between intelligent AI/DS systems and clean, interactive web interfaces using MongoDB, Express, React, and Node.js.
+                        I am <strong class="text-highlight">Selva Praveen C</strong>. Final-year B.E. student in Artificial Intelligence and Data Science (90% aggregate, zero arrears) with strong skills in web development (HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB) and a solid foundation in Python, Java, SQL, and OOP concepts.
                     </p>
                     
                     <!-- Code Terminal Feature -->
@@ -106,9 +108,10 @@
                             <div class="terminal-output" id="terminal-output">
                                 <span class="syntax-keyword">const</span> developer = {
                                   name: <span class="syntax-string">'Selva Praveen C'</span>,
-                                  role: <span class="syntax-string">'MERN & AI Developer'</span>,
-                                  skills: [<span class="syntax-string">'MongoDB'</span>, <span class="syntax-string">'Express'</span>, <span class="syntax-string">'React'</span>, <span class="syntax-string">'Node'</span>, <span class="syntax-string">'Python'</span>],
-                                  status: <span class="syntax-string">'Seeking Internship / Job Opportunities'</span>
+                                  degree: <span class="syntax-string">'B.E. AI & Data Science (90% aggregate)'</span>,
+                                  skills: [<span class="syntax-string">'HTML'</span>, <span class="syntax-string">'CSS'</span>, <span class="syntax-string">'JavaScript'</span>, <span class="syntax-string">'React.js'</span>, <span class="syntax-string">'Node.js'</span>, <span class="syntax-string">'Express.js'</span>, <span class="syntax-string">'MongoDB'</span>],
+                                  foundations: [<span class="syntax-string">'Python'</span>, <span class="syntax-string">'Java'</span>, <span class="syntax-string">'SQL'</span>],
+                                  status: <span class="syntax-string">'Seeking Software Engineering Opportunities'</span>
                                 };
                                 console.log(developer.status);
                             </div>
@@ -136,203 +139,221 @@
             </div>
         </section>
 
-        <!-- 2. My Work Section -->
+        <!-- 2. Experience & Education Section -->
+        <section id="experience" class="experience-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="badge">Career & Academics</div>
+                    <h2 class="section-title">Experience & Education</h2>
+                    <p class="section-subtitle">Industry internship experience combined with strong academic performance.</p>
+                </div>
+
+                <div class="exp-edu-grid">
+                    <!-- Column 1: Experience -->
+                    <div class="timeline-column">
+                        <h3 class="timeline-column-title"><i data-lucide="briefcase"></i> Experience</h3>
+                        
+                        <div class="timeline-card">
+                            <span class="timeline-badge">Completed</span>
+                            <h4 class="timeline-role">Internship Full Stack Development</h4>
+                            <div class="timeline-org">Sri Lakshmi Technology, Chennai</div>
+                            <p class="timeline-desc">Engaged in full-stack web application development, creating frontend user interfaces, backend API routes, and database connections.</p>
+                        </div>
+
+                        <div class="timeline-card">
+                            <span class="timeline-badge">Completed</span>
+                            <h4 class="timeline-role">Internship Data Analytics</h4>
+                            <div class="timeline-org">New Technologies</div>
+                            <p class="timeline-desc">Analyzed dataset structures, performing data cleaning, statistical evaluation, and visual analytics for actionable insights.</p>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Education -->
+                    <div class="timeline-column">
+                        <h3 class="timeline-column-title"><i data-lucide="graduation-cap"></i> Education</h3>
+                        
+                        <div class="timeline-card">
+                            <span class="timeline-badge">2023 – 2027</span>
+                            <h4 class="timeline-role">Bachelor of Technology — Artificial Intelligence & Data Science</h4>
+                            <div class="timeline-org">RVS Institute of Technology, Coimbatore</div>
+                            <p class="timeline-desc"><strong>91% aggregate (90% overall), with zero history of arrears.</strong> Specialized in AI/DS, Machine Learning, Web Technologies, Database Systems, Data Structures, and Software Engineering.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Project Experience Section -->
         <section id="work" class="work-section">
             <div class="container">
                 <div class="section-header text-center">
-                    <div class="badge">Portfolio Gallery</div>
-                    <h2 class="section-title">My Featured Works</h2>
-                    <p class="section-subtitle">Real-world full stack projects designed and engineered from the ground up.</p>
+                    <div class="badge">Project Experience</div>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-subtitle">Full-stack web applications engineered with modern JavaScript, Node.js, Express, and MongoDB.</p>
                 </div>
 
                 <!-- Filter Controls -->
                 <div class="filter-controls">
                     <button class="filter-btn active" data-filter="all">All Projects</button>
-                    <button class="filter-btn" data-filter="fullstack">Full Stack (MERN)</button>
-                    <button class="filter-btn" data-filter="backend">Backend & API</button>
-                    <button class="filter-btn" data-filter="frontend">Frontend & UI</button>
+                    <button class="filter-btn" data-filter="fullstack">MERN Stack</button>
                 </div>
 
                 <!-- Projects Grid -->
                 <div class="projects-grid" id="projects-grid">
-                    <!-- Project Card 1: DevSync -->
+                    <!-- Project Card 1: Vehicle Maintenance Tracker -->
                     <div class="project-card" data-category="fullstack">
                         <div class="project-header">
                             <div class="project-tags">
                                 <span class="tag">MERN Stack</span>
-                                <span class="tag">WebSockets</span>
+                                <span class="tag">React.js</span>
                             </div>
                             <div class="project-links">
-                                <a href="https://github.com/selva5067/devsync" target="_blank" class="project-link-icon" title="View Source"><i data-lucide="github"></i></a>
-                                <button class="project-link-icon detail-btn" data-project="devsync" title="View Details"><i data-lucide="external-link"></i></button>
+                                <a href="https://github.com/selva5067" target="_blank" class="project-link-icon" title="View Source"><i data-lucide="github"></i></a>
+                                <button class="project-link-icon detail-btn" data-project="vehicle-tracker" title="View Details"><i data-lucide="external-link"></i></button>
                             </div>
                         </div>
                         <div class="project-body">
                             <div class="project-icon-box">
-                                <i data-lucide="users" class="project-icon"></i>
+                                <i data-lucide="car" class="project-icon"></i>
                             </div>
-                            <h3 class="project-card-title">DevSync Workspace</h3>
-                            <p class="project-card-desc">Real-time collaborative markdown & code workspace. Enables multi-user editing, visual output previews, and room chatting.</p>
+                            <h3 class="project-card-title">Vehicle Maintenance Tracker</h3>
+                            <p class="project-card-desc">
+                                • Built an app to track vehicle service history and expenses.<br>
+                                • Added automated service reminders and support for tracking multiple vehicles.
+                            </p>
                         </div>
                         <div class="project-footer">
-                            <span class="project-tech">React • Socket.io • Express • MongoDB</span>
+                            <span class="project-tech">React.js • Node.js • Express.js • MongoDB</span>
                         </div>
                     </div>
 
-                    <!-- Project Card 2: MernCart -->
+                    <!-- Project Card 2: Real-Time Social Media Application -->
+                    <div class="project-card" data-category="fullstack">
+                        <div class="project-header">
+                            <div class="project-tags">
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">Socket.io</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/selva5067" target="_blank" class="project-link-icon" title="View Source"><i data-lucide="github"></i></a>
+                                <button class="project-link-icon detail-btn" data-project="social-media" title="View Details"><i data-lucide="external-link"></i></button>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-icon-box">
+                                <i data-lucide="message-square" class="project-icon"></i>
+                            </div>
+                            <h3 class="project-card-title">Real-Time Social Media Application</h3>
+                            <p class="project-card-desc">
+                                • Built a social media app with secure login, profile management, and post creation with images.<br>
+                                • Added real-time chat and a commenting/liking system using Socket.io.
+                            </p>
+                        </div>
+                        <div class="project-footer">
+                            <span class="project-tech">MongoDB • Express.js • React 18 (Vite) • Node.js</span>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3: Full-Stack E-Commerce Platform -->
                     <div class="project-card" data-category="fullstack">
                         <div class="project-header">
                             <div class="project-tags">
                                 <span class="tag">MERN Stack</span>
-                                <span class="tag">Redux</span>
+                                <span class="tag">E-Commerce</span>
                             </div>
                             <div class="project-links">
-                                <a href="https://github.com/selva5067/merncart" target="_blank" class="project-link-icon" title="View Source"><i data-lucide="github"></i></a>
-                                <button class="project-link-icon detail-btn" data-project="merncart" title="View Details"><i data-lucide="external-link"></i></button>
+                                <a href="https://github.com/selva5067/ecommerce" target="_blank" class="project-link-icon" title="View Source"><i data-lucide="github"></i></a>
+                                <button class="project-link-icon detail-btn" data-project="ecommerce" title="View Details"><i data-lucide="external-link"></i></button>
                             </div>
                         </div>
                         <div class="project-body">
                             <div class="project-icon-box">
-                                <i data-lucide="shopping-bag" class="project-icon"></i>
+                                <i data-lucide="shopping-cart" class="project-icon"></i>
                             </div>
-                            <h3 class="project-card-title">MernCart E-Commerce</h3>
-                            <p class="project-card-desc">An optimized e-commerce platform with stripe payment gateway integration, role-based dashboards, and state-driven carts.</p>
+                            <h3 class="project-card-title">Full-Stack E-Commerce Platform</h3>
+                            <p class="project-card-desc">
+                                • Built an online shopping platform with secure login, product management, and order processing.<br>
+                                • Added product search, filtering, and a shopping cart for a smooth buying experience.
+                            </p>
                         </div>
                         <div class="project-footer">
-                            <span class="project-tech">React • Redux • Node.js • Stripe</span>
-                        </div>
-                    </div>
-
-                    <!-- Project Card 3: TaskFlux -->
-                    <div class="project-card" data-category="frontend">
-                        <div class="project-header">
-                            <div class="project-tags">
-                                <span class="tag">Frontend</span>
-                                <span class="tag">UX / Drag-Drop</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/selva5067/taskflux" target="_blank" class="project-link-icon" title="View Source"><i data-lucide="github"></i></a>
-                                <button class="project-link-icon detail-btn" data-project="taskflux" title="View Details"><i data-lucide="external-link"></i></button>
-                            </div>
-                        </div>
-                        <div class="project-body">
-                            <div class="project-icon-box">
-                                <i data-lucide="kanban" class="project-icon"></i>
-                            </div>
-                            <h3 class="project-card-title">TaskFlux Kanban</h3>
-                            <p class="project-card-desc">A visual project management tool featuring drag-and-drop workflow status columns, task tagging, and local persistence storage.</p>
-                        </div>
-                        <div class="project-footer">
-                            <span class="project-tech">HTML5 Dnd • TailwindCSS • React</span>
-                        </div>
-                    </div>
-
-                    <!-- Project Card 4: API Gateway -->
-                    <div class="project-card" data-category="backend">
-                        <div class="project-header">
-                            <div class="project-tags">
-                                <span class="tag">Backend</span>
-                                <span class="tag">Security</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/selva5067/api-gateway" target="_blank" class="project-link-icon" title="View Source"><i data-lucide="github"></i></a>
-                                <button class="project-link-icon detail-btn" data-project="gateway" title="View Details"><i data-lucide="external-link"></i></button>
-                            </div>
-                        </div>
-                        <div class="project-body">
-                            <div class="project-icon-box">
-                                <i data-lucide="shield-check" class="project-icon"></i>
-                            </div>
-                            <h3 class="project-card-title">Secure Auth & Gateway</h3>
-                            <p class="project-card-desc">An Express-based auth and rate-limiting gateway microservice, handling JWT token issuance, session encryption, and route caching.</p>
-                        </div>
-                        <div class="project-footer">
-                            <span class="project-tech">Node.js • Express • Redis • JWT</span>
+                            <span class="project-tech">React.js • Node.js • Express.js • MongoDB</span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 3. Why Me Section -->
-        <section id="why-me" class="why-me-section">
+        <!-- 4. Core Competencies Section -->
+        <section id="skills" class="skills-section">
             <div class="container">
                 <div class="section-header text-center">
-                    <div class="badge">My Value Proposition</div>
-                    <h2 class="section-title">Why Hire Me?</h2>
-                    <p class="section-subtitle">Bridging engineering principles with modern stack execution.</p>
+                    <div class="badge">Technical Skills</div>
+                    <h2 class="section-title">Core Competencies</h2>
+                    <p class="section-subtitle">Categorized skills and tools profile as detailed in resume.</p>
                 </div>
 
-                <div class="why-me-grid">
-                    <!-- Value Point 1: Solid CS Foundations -->
-                    <div class="value-card">
-                        <div class="value-icon-box">
-                            <i data-lucide="graduation-cap"></i>
-                        </div>
-                        <h3 class="value-title">Academic & CS Foundations</h3>
-                        <p class="value-desc">As a B.Tech Artificial Intelligence and Data Science student, I have deep theoretical foundations in algorithms, machine learning, databases, and clean system design principles.</p>
-                    </div>
-
-                    <!-- Value Point 2: Full-Stack Integration -->
-                    <div class="value-card">
-                        <div class="value-icon-box">
-                            <i data-lucide="cpu"></i>
-                        </div>
-                        <h3 class="value-title">Full-Stack MERN Specialization</h3>
-                        <p class="value-desc">I don't just write templates. I design scalable MongoDB documents, build robust REST APIs in Express/Node, and connect them to stateful React frontends.</p>
-                    </div>
-
-                    <!-- Value Point 3: Clean, Scalable Code -->
-                    <div class="value-card">
-                        <div class="value-icon-box">
-                            <i data-lucide="terminal"></i>
-                        </div>
-                        <h3 class="value-title">Clean Coding Practices</h3>
-                        <p class="value-desc">I enforce code cleanliness using modular folder structures (MVC/Service-based), structured error boundaries, secure validation (Zod/Joi), and unit testing.</p>
-                    </div>
-
-                    <!-- Value Point 4: Agility & Continuous Learning -->
-                    <div class="value-card">
-                        <div class="value-icon-box">
-                            <i data-lucide="rocket"></i>
-                        </div>
-                        <h3 class="value-title">Agility & Eager Growth</h3>
-                        <p class="value-desc">With internship experience and open-source contributions, I'm accustomed to agile environments. I learn and adapt to new codebases and tools extremely fast.</p>
-                    </div>
-                </div>
-
-                <!-- Competency Skill Dashboard -->
                 <div class="skills-dashboard">
-                    <h3 class="skills-dashboard-title text-center">My Tech Stack Competencies</h3>
-                    <div class="skills-container">
+                    <div class="skills-container-5col">
+                        <!-- Web & Frontend -->
                         <div class="skill-category">
-                            <span class="skill-category-name">Frontend</span>
+                            <span class="skill-category-name">Web & Frontend</span>
                             <div class="skill-tags">
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> HTML5</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> CSS3</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> JavaScript (ES6+)</span>
                                 <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> React.js</span>
-                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Redux Toolkit</span>
-                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Next.js</span>
-                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Tailwind CSS</span>
-                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> TypeScript</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Redux</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Responsive Web Design</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Bootstrap</span>
                             </div>
                         </div>
+
+                        <!-- Backend & APIs -->
                         <div class="skill-category">
-                            <span class="skill-category-name">Backend</span>
+                            <span class="skill-category-name">Backend & APIs</span>
                             <div class="skill-tags">
                                 <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Node.js</span>
                                 <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Express.js</span>
-                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> REST APIs</span>
-                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> GraphQL</span>
-                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> WebSockets (Socket.io)</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> RESTful API Design</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> JWT Auth</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Middleware Dev</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Socket.io</span>
                             </div>
                         </div>
+
+                        <!-- Database Management -->
                         <div class="skill-category">
-                            <span class="skill-category-name">Database & Infra</span>
+                            <span class="skill-category-name">Database Management</span>
                             <div class="skill-tags">
-                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> MongoDB</span>
-                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Redis Caching</span>
-                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> PostgreSQL / SQL</span>
-                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Docker Containers</span>
-                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Git / CI/CD</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> MongoDB (Mongoose ODM)</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> SQL</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Schema Design</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Database Query</span>
+                            </div>
+                        </div>
+
+                        <!-- Languages & Tools -->
+                        <div class="skill-category">
+                            <span class="skill-category-name">Languages & Tools</span>
+                            <div class="skill-tags">
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> JavaScript</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Python</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Core Java</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Git & GitHub</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Vercel / Netlify / Render</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Postman / VS Code</span>
+                            </div>
+                        </div>
+
+                        <!-- Professional Practices -->
+                        <div class="skill-category">
+                            <span class="skill-category-name">Professional Practices</span>
+                            <div class="skill-tags">
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Problem Solving</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Agile Collaboration</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Teamwork</span>
+                                <span class="skill-badge"><i data-lucide="check" class="skill-check"></i> Communication</span>
                             </div>
                         </div>
                     </div>
@@ -340,7 +361,82 @@
             </div>
         </section>
 
-        <!-- 4. Contact Details & Download CV Section -->
+        <!-- 5. Certifications & Leadership Section -->
+        <section id="leadership" class="leadership-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="badge">Beyond Coding</div>
+                    <h2 class="section-title">Certifications & Leadership</h2>
+                    <p class="section-subtitle">Verified professional credentials and leadership roles.</p>
+                </div>
+
+                <div class="leadership-grid">
+                    <!-- Certifications Card -->
+                    <div class="leadership-card">
+                        <h3 class="leadership-card-title"><i data-lucide="award"></i> Certifications</h3>
+                        <div class="leadership-list">
+                            <div class="leadership-item">
+                                <div class="leadership-icon-box">
+                                    <i data-lucide="shield-check"></i>
+                                </div>
+                                <div>
+                                    <div class="leadership-role-title">MERN Stack Development</div>
+                                    <div class="leadership-org-name">Guvi (Incubated by IIT Madras)</div>
+                                </div>
+                            </div>
+
+                            <div class="leadership-item">
+                                <div class="leadership-icon-box">
+                                    <i data-lucide="code"></i>
+                                </div>
+                                <div>
+                                    <div class="leadership-role-title">Web Development</div>
+                                    <div class="leadership-org-name">Corizo</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Leadership & Extracurricular Card -->
+                    <div class="leadership-card">
+                        <h3 class="leadership-card-title"><i data-lucide="users"></i> Leadership & Extracurricular</h3>
+                        <div class="leadership-list">
+                            <div class="leadership-item">
+                                <div class="leadership-icon-box">
+                                    <i data-lucide="star"></i>
+                                </div>
+                                <div>
+                                    <div class="leadership-role-title">Vice President</div>
+                                    <div class="leadership-org-name">Nexaura Association (2025–2026)</div>
+                                </div>
+                            </div>
+
+                            <div class="leadership-item">
+                                <div class="leadership-icon-box">
+                                    <i data-lucide="heart-handshake"></i>
+                                </div>
+                                <div>
+                                    <div class="leadership-role-title">Coordinator</div>
+                                    <div class="leadership-org-name">GreenPulse Club (2025–2026)</div>
+                                </div>
+                            </div>
+
+                            <div class="leadership-item">
+                                <div class="leadership-icon-box">
+                                    <i data-lucide="user-check"></i>
+                                </div>
+                                <div>
+                                    <div class="leadership-role-title">Representative</div>
+                                    <div class="leadership-org-name">CyberRockz Association (2024–2025)</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Contact Details & Resume Download Section -->
         <section id="contact" class="contact-section">
             <div class="container">
                 <div class="section-header text-center">
@@ -353,7 +449,7 @@
                     <!-- Contact Cards / Info -->
                     <div class="contact-info">
                         <h3 class="contact-subtitle">Contact Information</h3>
-                        <p class="contact-info-desc">Feel free to reach out directly through any of these platforms. I will respond within 24 hours.</p>
+                        <p class="contact-info-desc">Feel free to reach out directly through any of these channels.</p>
 
                         <div class="info-links">
                             <div class="info-item">
@@ -373,6 +469,16 @@
                                 <div class="info-content">
                                     <span class="info-label">Phone</span>
                                     <a href="tel:+916381366289" class="info-value"><i data-lucide="phone" class="anchor-icon"></i> +91 63813 66289</a>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div class="info-content">
+                                    <span class="info-label">Location</span>
+                                    <span class="info-value">Coimbatore, India</span>
                                 </div>
                             </div>
 
@@ -400,22 +506,11 @@
                         <!-- CV Download Area -->
                         <div class="cv-download-card">
                             <div class="cv-download-desc">
-                                <h4 class="cv-title">Need an offline copy?</h4>
-                                <p class="cv-text">Download my full professional CV including coursework, internships, and project details.</p>
+                                <h4 class="cv-title">Download Resume PDF</h4>
+                                <p class="cv-text">Download my full professional resume updated with current projects, education, and competencies.</p>
                             </div>
                             <a href="./assets/resume.pdf" download="Selva_Praveen_CV.pdf" class="btn btn-primary cv-btn" id="download-cv-btn">
-                                <i data-lucide="download"></i> Download CV
-                            </a>
-                        </div>
-
-                        <!-- Certifications Area -->
-                        <div class="cv-download-card" style="margin-top: 1.5rem;">
-                            <div class="cv-download-desc">
-                                <h4 class="cv-title">MERN Stack Certified</h4>
-                                <p class="cv-text">GUVI Geek Network (Incubated by IIT Madras) credential.</p>
-                            </div>
-                            <a href="https://drive.google.com/file/d/1GTuPKja8e_ggbnvKEf5YZPQWm4URuWMf/view" target="_blank" class="btn btn-secondary cv-btn">
-                                <i data-lucide="award"></i> View Certificate
+                                <i data-lucide="download"></i> Download Resume PDF
                             </a>
                         </div>
                     </div>
@@ -426,17 +521,17 @@
                         <form id="contact-form" class="contact-form">
                             <div class="form-group">
                                 <label for="form-name">Full Name</label>
-                                <input type="text" id="form-name" required placeholder="John Doe">
+                                <input type="text" id="form-name" required placeholder="Your Name">
                             </div>
                             
                             <div class="form-group">
                                 <label for="form-email">Email Address</label>
-                                <input type="email" id="form-email" required placeholder="john@example.com">
+                                <input type="email" id="form-email" required placeholder="your.email@example.com">
                             </div>
 
                             <div class="form-group">
                                 <label for="form-message">Message</label>
-                                <textarea id="form-message" rows="5" required placeholder="Hi Selva, I'd love to chat about an opportunity..."></textarea>
+                                <textarea id="form-message" rows="5" required placeholder="Hi Selva, I'd love to discuss an opportunity with you..."></textarea>
                             </div>
 
                             <button type="submit" class="btn btn-primary btn-block submit-btn" id="form-submit-btn">
